@@ -1,0 +1,4 @@
+===== FULL EVALUATION METRICS =====
+Number of samples: 1070
+Mean MSE: 0.737901, Std: 0.009032
+Mean Latent Norm: 0.493227

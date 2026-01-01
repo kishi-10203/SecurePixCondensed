@@ -1,0 +1,17 @@
+#dataset
+dataset/
+
+#VSCode settings
+.vscode/
+
+#Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+#logs
+logs/
+
+#environment files
+.env
+dev/
